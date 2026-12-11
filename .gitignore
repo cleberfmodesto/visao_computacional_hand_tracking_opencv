@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.vscode/
+*.code-workspace
+.env
+.env.*
+*.egg-info/
+dist/
+build/

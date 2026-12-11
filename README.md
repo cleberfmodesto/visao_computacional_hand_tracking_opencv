@@ -1,0 +1,2 @@
+# visao_computacional_hand_tracking_opencv
+visao_computacional_hand_tracking_opencv
